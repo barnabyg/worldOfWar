@@ -1,0 +1,38 @@
+{
+	"name": "worldofwar",
+	"version": "1.0.0",
+	"description": "",
+	"directories": {
+		"doc": "docs"
+	},
+	"scripts": {
+		"dev": "vite",
+		"test": "playwright test",
+		"verify": "biome format . && biome lint --error-on-warnings . && tsc && biome check --error-on-warnings . && npm test && npm audit && secretlint \"src/**\" \"tests/**\" \"*.ts\" \"*.mjs\" \"*.json\" index.html && npm ls && vite build --outDir node_modules/.verification"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/barnabyg/worldOfWar.git"
+	},
+	"keywords": [],
+	"author": "",
+	"type": "module",
+	"bugs": {
+		"url": "https://github.com/barnabyg/worldOfWar/issues"
+	},
+	"homepage": "https://github.com/barnabyg/worldOfWar#readme",
+	"devDependencies": {
+		"@biomejs/biome": "2.6.12",
+		"@playwright/test": "1.66.1",
+		"@secretlint/secretlint-rule-preset-recommend": "13.1.0",
+		"@types/node": "24.19.5",
+		"@types/papaparse": "5.5.3",
+		"secretlint": "15.3.0",
+		"typescript": "7.1.2",
+		"vite": "8.4.6"
+	},
+	"private": true,
+	"dependencies": {
+		"papaparse": "5.7.2"
+	}
+}

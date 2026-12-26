@@ -1,0 +1,13 @@
+{
+	"files": {
+		"includes": [
+			"src/**",
+			"tests/**",
+			"*.ts",
+			"*.mjs",
+			"*.json",
+			"!package-lock.json"
+		]
+	},
+	"linter": { "rules": { "preset": "recommended" } }
+}
