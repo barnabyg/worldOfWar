@@ -1,0 +1,21 @@
+World of War — conflict data credits
+
+Correlates of War Project
+https://correlatesofwar.org/data-sets/cow-war/
+Inter-State, Extra-State and Non-State War Data v4.0 and Intra-State War Data v5.1.
+Sarkees, Meredith Reid and Frank Wayman (2010). Resort to War, 1816–2007. CQ Press.
+Sarkees, Meredith Reid and Jeffrey Dixon (2015). A Guide to Intra-state Wars. CQ Press.
+
+Uppsala Conflict Data Program (UCDP)
+https://ucdp.uu.se/downloads/
+UCDP/PRIO Armed Conflict and UCDP Non-State Conflict v26.1, Candidate Events 26.0 through November 2026.
+Used under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Adaptations include country aliases, labels, categorisation, time windows, aggregation and intensity filters. The provisional event classifications are atlas estimates.
+
+Davies, Shawn, Therése Pettersson and Magnus Öberg (2026). Organized violence 1989–2025, and violent political protests. Journal of Peace Research. https://doi.org/10.1093/jopres/xjag046
+Gleditsch, Nils Petter, Peter Wallensteen, Mikael Eriksson, Margareta Sollenberg and Håvard Strand (2002). Armed Conflict 1946–2001: A New Dataset. Journal of Peace Research 39(5).
+Sundberg, Ralph, Kristine Eck and Joakim Kreutz (2012). Introducing the UCDP Non-State Conflict Dataset. Journal of Peace Research 49(2).
+Hegre, Håvard, Mihai Croicu, Kristine Eck and Stina Högbladh (2020). Introducing the UCDP Candidate Events Dataset. Research & Politics.
+
+ACLED (Armed Conflict Location & Event Data) https://acleddata.com/
+Only used when a user opens a local ACLED export. No ACLED records are bundled.
